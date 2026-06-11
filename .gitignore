@@ -1,0 +1,18 @@
+# Maven build output
+target/
+
+# Sensitive config - never commit real credentials
+src/main/resources/mail.properties
+src/main/resources/db.properties
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

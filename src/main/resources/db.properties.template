@@ -1,0 +1,5 @@
+# XAMPP MySQL defaults: user=root, password=empty, port=3306
+# If you set a MySQL password in XAMPP, put it in db.password below
+db.url=jdbc:mysql://localhost:3306/ems_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.username=root
+db.password=

@@ -1,0 +1,11 @@
+mail.smtp.host=smtp.gmail.com
+mail.smtp.port=587
+mail.smtp.auth=true
+mail.smtp.starttls.enable=true
+mail.smtp.connectiontimeout=5000
+mail.smtp.timeout=5000
+# Replace with your Gmail address and App Password
+# To get an App Password: Google Account > Security > 2-Step Verification > App Passwords
+mail.user=your-email@gmail.com
+mail.password=your-app-password
+mail.from=your-email@gmail.com
